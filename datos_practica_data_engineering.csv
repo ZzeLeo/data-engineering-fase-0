@@ -1,0 +1,21 @@
+﻿id,nombre,edad,ciudad,salario,carrera
+1,Juan Pérez,22.0,Santiago,450000.0,Ingeniería
+2,Ana López,25.0,Valparaíso,520000.0,Informática
+3,Pedro González,21.0,Concepción,410000.0,Administración
+4,María Soto,28.0,Santiago,650000.0,Informática
+5,Carlos Rojas,24.0,La Serena,480000.0,Ingeniería
+6,Camila Díaz,23.0,Santiago,500000.0,Diseño
+7,Diego Muñoz,27.0,Temuco,570000.0,Informática
+8,Valentina Silva,26.0,Rancagua,550000.0,Ingeniería
+9,Andrés Castro,30.0,Santiago,720000.0,Informática
+10,Fernanda Torres,22.0,Valparaíso,430000.0,Diseño
+11,Juan Pérez,22.0,Santiago,450000.0,Ingeniería
+12,Gabriel Fuentes,,Concepción,460000.0,Administración
+13,Sofía Vargas,24.0,,510000.0,Informática
+14,Nicolás Herrera,,,,
+15,Daniela Morales,29.0,Santiago,680000.0,Ingeniería
+16,Tomás Espinoza,20.0,Talca,390000.0,Administración
+17,Paula Navarro,31.0,Santiago,750000.0,Informática
+18,Matías Araya,23.0,Antofagasta,470000.0,Ingeniería
+19,Constanza Reyes,25.0,Viña del Mar,530000.0,Diseño
+20,Sebastián Bravo,26.0,Santiago,590000.0,Informática
